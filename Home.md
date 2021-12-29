@@ -76,7 +76,7 @@ Enter the newly cloned repository folder and install the project modules
 cd Midback
 npm install
 ```
-When all modules are installed, create an env file in the repository folder
+When all modules are installed, create an **env** file in the repository folder
 ```
 vim .env
 ```
@@ -115,11 +115,11 @@ Install nginx
 ```
 apt install nginx
 ```
-Copy the Midback repository to /var/www/midback
+Copy the Midback repository to **/var/www/midback**
 ```
 cp Midback /var/www/midback
 ```
-Enter the /etc/nginx/sites-available path and edit default file
+Enter the **/etc/nginx/sites-available** path and edit **default** file
 ```
 cd /etc/nginx/sites-available/
 vim default
@@ -148,7 +148,7 @@ server {
   }
 }
 ```
-Copy the default file to the following path: /etc/nginx/sites-enabled
+Copy the **default** file to the following path: **/etc/nginx/sites-enabled**
 ```
 cp default /etc/nginx/sites-enabled/default
 ```
