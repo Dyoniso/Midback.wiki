@@ -1,5 +1,4 @@
-# Midback - Manual Installation
-Tested On Ubuntu LTS 18.04
+ Tested On Ubuntu LTS 18.04
 
 # Step 1: Database
 
