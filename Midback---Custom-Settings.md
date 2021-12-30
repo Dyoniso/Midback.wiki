@@ -18,3 +18,11 @@ PUBLIC_POST=true
 ```
 Some env settings are customized in Midback like:
 1. ```PUBLIC_POST``` Defines whether posting files will be public or restricted to admin
+2. ```PASSPORT``` Defines whether or not a user should go through the passport screen
+3. ```SAME_FILES``` Defines whether Midback accepts files from the same source
+4. ```VIP_CYCLE``` Activate or Deactivate the VIP system
+5. ```GOAL_CYCLE``` Activate or Deactivate the Goal system 
+6. ```HOLIDAYS_CYCLE``` Activate or Deactivate the Holidays system 
+7. ```HOLIDAYS_RANGE``` Maximum length of days after the holiday system
+8. ```ADMIN_PASSWORD``` Password you will use to mod the MidBack
+9. ```FILES_ACCESS_URL``` 
