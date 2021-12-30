@@ -23,7 +23,7 @@ Some env settings are customized in Midback like:
 4. ```VIP_CYCLE``` Activate or Deactivate the VIP system
 5. ```GOAL_CYCLE``` Activate or Deactivate the Goal system 
 6. ```HOLIDAYS_CYCLE``` Activate or Deactivate the Holidays system 
-7. ```HOLIDAYS_RANGE``` Maximum length of days after the holiday system
+7. ```HOLIDAYS_RANGE``` Maximum length of days after the holidays system
 8. ```ADMIN_PASSWORD``` Password you will use to mod the MidBack
 9. ```FILES_ACCESS_URL``` Folder name where the files will be saved
 10. ```DATABASE_URL``` Location of your postgresql database
