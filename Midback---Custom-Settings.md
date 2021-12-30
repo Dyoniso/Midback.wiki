@@ -29,3 +29,6 @@ Some env settings are customized in Midback like:
 10. ```DATABASE_URL``` Location of your postgresql database
 11. ```ADS_KEY``` Your [A-ADS](https://a-ads.com/) User Key. ([A-ADS](https://a-ads.com/) registration required)
 12. ```PAGE_SIZE``` The number of files each page will render
+13. ```MAX_FILES``` Maximum amount each board will support
+14. ```HOSTNAME``` Hostname of server node
+15. ```PORT``` Port that the node server will listen to
