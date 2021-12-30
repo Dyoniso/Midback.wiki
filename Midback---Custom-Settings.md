@@ -2,8 +2,8 @@ The default configuration env file:
 ```
 SERVER_PORT=5000
 HOSTNAME=127.0.0.1
-MAX_FILES=20000
-PAGE_SIZE=30
+MAX_FILES=8000
+PAGE_SIZE=80
 ADS_KEY=1753969
 DATABASE_URL=postgres://postgres:X-ADMIN_PASSWORD@localhost:5432/midback
 FILES_ACCESS_URL=/files
@@ -25,4 +25,7 @@ Some env settings are customized in Midback like:
 6. ```HOLIDAYS_CYCLE``` Activate or Deactivate the Holidays system 
 7. ```HOLIDAYS_RANGE``` Maximum length of days after the holiday system
 8. ```ADMIN_PASSWORD``` Password you will use to mod the MidBack
-9. ```FILES_ACCESS_URL``` 
+9. ```FILES_ACCESS_URL``` Folder name where the files will be saved
+10. ```DATABASE_URL``` Location of your postgresql database
+11. ```ADS_KEY``` Your [A-ADS](https://a-ads.com/) User Key. ([A-ADS](https://a-ads.com/) registration required)
+12. ```PAGE_SIZE``` The number of files each page will render
