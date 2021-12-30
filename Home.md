@@ -94,6 +94,9 @@ HOLIDAYS_RANGE=8
 HOLIDAYS_CYCLE=true
 GOAL_CYCLE=true
 VIP_CYCLE=true
+SAME_FILES=false
+PASSPORT=true
+PUBLIC_POST=true
 ```
 This will be the Midback configuration file, if you want to change the amount of files per page, disable or enable specific systems, change the administrator password or connect to other database types, use this file to configure.
 
