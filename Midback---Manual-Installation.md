@@ -99,6 +99,15 @@ PUBLIC_POST=true
 ```
 This will be the Midback configuration file, if you want to change the amount of files per page, disable or enable specific systems, change the administrator password or connect to other database types, use this file to configure.
 
+Inside the repository create a folder called **security**
+```
+mkdir security
+```
+Now inside the **security** folder generate the set of keys RS256
+```
+ssh-keygen -p -t rsa -N '' -b 4096 -m PEM -f jwtRS256.key
+openssl rsa -in jwtRS256.key -pubout -outform PEM -out jwtRS256.key.pub
+```
 Install ffmpeg
 ```
 apt install ffmpeg
