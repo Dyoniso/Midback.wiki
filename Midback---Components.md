@@ -28,3 +28,15 @@ The goal system is designed to encourage users to post files to Midback
 
 For every file posted, the goal progress bar will increase, when it reaches the limit, the system will generate a free 3-day vip key as a reward to all users who contributed their files.
 
+# Search Tags
+
+With version 3.2, the TAGS system was designed to facilitate the search for files by means of keys.
+
+![](https://i.ibb.co/3y4tXc3/tags-preview-2.png)
+
+Tags are used as a search suggestion
+
+![](https://i.ibb.co/gJ36L6r/tags-preview-1.png)
+
+
+
