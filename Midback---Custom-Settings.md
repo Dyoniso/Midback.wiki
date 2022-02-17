@@ -2,19 +2,19 @@ The default configuration env file:
 ```
 SERVER_PORT=5000
 HOSTNAME=127.0.0.1
-MAX_FILES=8000
-PAGE_SIZE=80
-ADS_KEY=1753969
 DATABASE_URL=postgres://postgres:X-ADMIN_PASSWORD@localhost:5432/midback
-FILES_ACCESS_URL=/files
-ADMIN_PASSWORD=X_ADMIN_PASSWORD
-HOLIDAYS_RANGE=8
-HOLIDAYS_CYCLE=true
-GOAL_CYCLE=true
-VIP_CYCLE=true
-SAME_FILES=false
-PASSPORT=true
-PUBLIC_POST=true
+MB_MAX_FILES=8000
+MB_PAGE_SIZE=80
+MB_ADS_KEY=1753969
+MB_FILES_ACCESS_URL=/files
+MB_ADMIN_PASSWORD=X_ADMIN_PASSWORD
+MB_HOLIDAYS_RANGE=8
+MB_HOLIDAYS_CYCLE=true
+MB_GOAL_CYCLE=true
+MB_VIP_CYCLE=true
+MB_SAME_FILES=false
+MB_PASSPORT=true
+MB_PUBLIC_POST=true
 ```
 Some env settings are customized in Midback like:
 1. ```PUBLIC_POST``` Defines whether posting files will be public or restricted to admin
@@ -32,3 +32,6 @@ Some env settings are customized in Midback like:
 13. ```MAX_FILES``` Maximum amount each board will support
 14. ```HOSTNAME``` Hostname of server node
 15. ```PORT``` Port that the node server will listen to
+
+See the status screen for a better view of the settings:
+![](https://i.ibb.co/FXZwBg3/status.png)
