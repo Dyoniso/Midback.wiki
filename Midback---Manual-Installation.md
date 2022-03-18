@@ -83,19 +83,19 @@ with the following contents
 ```
 SERVER_PORT=5000
 HOSTNAME=127.0.0.1
-MAX_FILES=10000
-PAGE_SIZE=80
-ADS_KEY=1753969
 DATABASE_URL=postgres://postgres:database-password@127.0.0.1:5432/Midback
-FILES_ACCESS_URL=/files
-ADMIN_PASSWORD=admin-password
-HOLIDAYS_RANGE=8
-HOLIDAYS_CYCLE=true
-GOAL_CYCLE=true
-VIP_CYCLE=true
-SAME_FILES=false
-PASSPORT=true
-PUBLIC_POST=true
+MB_MAX_FILES=8000
+MB_PAGE_SIZE=80
+MB_ADS_KEY=1753969
+MB_FILES_ACCESS_URL=/files
+MB_ADMIN_PASSWORD=X_ADMIN_PASSWORD
+MB_HOLIDAYS_RANGE=8
+MB_HOLIDAYS_CYCLE=true
+MB_GOAL_CYCLE=true
+MB_VIP_CYCLE=true
+MB_SAME_FILES=false
+MB_PASSPORT=true
+MB_PUBLIC_POST=true
 ```
 This will be the Midback configuration file, if you want to change the amount of files per page, disable or enable specific systems, change the administrator password or connect to other database types, use this file to configure.
 
